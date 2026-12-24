@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="I build with AI. Coding agents, apps, pipelines. Skip straight to the deep end.">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#1b1240"/></linearGradient></defs>
+  <rect x="2" y="2" width="396" height="296" rx="22" fill="url(#bg)" stroke="#f472b6" stroke-width="3"/>
+  <g transform="translate(72 84)"><rect x="-46" y="-32" width="92" height="64" rx="10" fill="none" stroke="#f472b6" stroke-width="4"/><text x="0" y="11" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="30" font-weight="700" fill="#f472b6">&lt;/&gt;</text></g>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="372" y="52" text-anchor="end" font-size="13" font-weight="700" letter-spacing="2" fill="#f472b6">DOOR 3</text>
+    <text x="30" y="176" font-size="30" font-weight="800" fill="#f8fafc">I build with AI</text>
+    <text x="30" y="208" font-size="16" fill="#cbd5e1">Coding agents, apps, pipelines.</text>
+    <text x="30" y="230" font-size="16" fill="#cbd5e1">Skip straight to the deep end.</text>
+    <rect x="30" y="250" width="128" height="32" rx="16" fill="#f472b6"/>
+    <text x="47" y="271" font-size="15" font-weight="800" fill="#0a0f1f">Go deep  →</text>
+  </g>
+</svg>

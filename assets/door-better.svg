@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="I use AI already. Getting so-so answers? Learn the habits, grab the prompts.">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#1b1240"/></linearGradient></defs>
+  <rect x="2" y="2" width="396" height="296" rx="22" fill="url(#bg)" stroke="#818cf8" stroke-width="3"/>
+  <g transform="translate(72 84)"><path d="M0 -40 L9 -9 L40 0 L9 9 L0 40 L-9 9 L-40 0 L-9 -9 Z" fill="#818cf8"/><path d="M34 -38 L38 -26 L50 -22 L38 -18 L34 -6 L30 -18 L18 -22 L30 -26 Z" fill="#818cf8" opacity=".7"/></g>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="372" y="52" text-anchor="end" font-size="13" font-weight="700" letter-spacing="2" fill="#818cf8">DOOR 2</text>
+    <text x="30" y="176" font-size="30" font-weight="800" fill="#f8fafc">I use AI already</text>
+    <text x="30" y="208" font-size="16" fill="#cbd5e1">Getting so-so answers?</text>
+    <text x="30" y="230" font-size="16" fill="#cbd5e1">Learn the habits, grab the prompts.</text>
+    <rect x="30" y="250" width="156.2" height="32" rx="16" fill="#818cf8"/>
+    <text x="47" y="271" font-size="15" font-weight="800" fill="#0a0f1f">Get better  →</text>
+  </g>
+</svg>

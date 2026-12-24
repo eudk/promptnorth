@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 600" role="img" aria-labelledby="t d">
+  <title id="t">The six beats of a video prompt</title>
+  <desc id="d">A film strip with six frames: shot and camera, subject, action, setting, light and style, and sound, followed by a colour-coded example prompt.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#171335"/>
+    </linearGradient>
+    <pattern id="holes" width="31" height="16" patternUnits="userSpaceOnUse">
+      <rect x="8" y="3" width="15" height="10" rx="2.5" fill="#0a0f1f"/>
+    </pattern>
+  </defs>
+  <rect width="1220" height="600" rx="24" fill="url(#bg)"/>
+
+  <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="60" y="58" font-size="28" font-weight="800" fill="#f8fafc">The six beats of a video prompt</text>
+    <text x="60" y="86" font-size="16" fill="#94a3b8">Write it like a shot on a call sheet. Most current video models understand this shape.</text>
+
+    <!-- film strip -->
+    <rect x="40" y="112" width="1140" height="206" rx="12" fill="#1e293b"/>
+    <rect x="40" y="116" width="1140" height="16" fill="url(#holes)"/>
+    <rect x="40" y="298" width="1140" height="16" fill="url(#holes)"/>
+
+    <g>
+      <rect x="58" y="140" width="174" height="150" rx="10" fill="#0a0f1f" stroke="#5eead4" stroke-width="2.5"/>
+      <rect x="244" y="140" width="174" height="150" rx="10" fill="#0a0f1f" stroke="#38bdf8" stroke-width="2.5"/>
+      <rect x="430" y="140" width="174" height="150" rx="10" fill="#0a0f1f" stroke="#818cf8" stroke-width="2.5"/>
+      <rect x="616" y="140" width="174" height="150" rx="10" fill="#0a0f1f" stroke="#a78bfa" stroke-width="2.5"/>
+      <rect x="802" y="140" width="174" height="150" rx="10" fill="#0a0f1f" stroke="#f472b6" stroke-width="2.5"/>
+      <rect x="988" y="140" width="174" height="150" rx="10" fill="#0a0f1f" stroke="#fbbf24" stroke-width="2.5"/>
+    </g>
+
+    <g text-anchor="middle">
+      <g font-size="40" font-weight="800">
+        <text x="145" y="194" fill="#5eead4">1</text>
+        <text x="331" y="194" fill="#38bdf8">2</text>
+        <text x="517" y="194" fill="#818cf8">3</text>
+        <text x="703" y="194" fill="#a78bfa">4</text>
+        <text x="889" y="194" fill="#f472b6">5</text>
+        <text x="1075" y="194" fill="#fbbf24">6</text>
+      </g>
+      <g font-size="18" font-weight="700" fill="#f8fafc">
+        <text x="145" y="230">Shot and camera</text>
+        <text x="331" y="230">Subject</text>
+        <text x="517" y="230">Action</text>
+        <text x="703" y="230">Setting</text>
+        <text x="889" y="230">Light and style</text>
+        <text x="1075" y="230">Sound</text>
+      </g>
+      <g font-size="13" fill="#94a3b8">
+        <text x="145" y="254">framing, lens,</text>
+        <text x="145" y="272">one camera move</text>
+        <text x="331" y="254">who or what,</text>
+        <text x="331" y="272">described concretely</text>
+        <text x="517" y="254">one clear beat</text>
+        <text x="517" y="272">per shot</text>
+        <text x="703" y="254">place, time,</text>
+        <text x="703" y="272">weather</text>
+        <text x="889" y="254">light source, palette,</text>
+        <text x="889" y="272">film stock</text>
+        <text x="1075" y="254">dialogue, effects,</text>
+        <text x="1075" y="272">ambience</text>
+      </g>
+    </g>
+
+    <!-- example -->
+    <text x="60" y="366" font-size="13" font-weight="700" letter-spacing="2" fill="#5eead4">THE SAME SIX BEATS AS ONE PROMPT</text>
+    <rect x="60" y="382" width="1100" height="190" rx="14" fill="#0f172a" stroke="#334155"/>
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="16">
+      <g>
+        <circle cx="88" cy="409" r="5" fill="#5eead4"/>
+        <circle cx="88" cy="437" r="5" fill="#38bdf8"/>
+        <circle cx="88" cy="465" r="5" fill="#818cf8"/>
+        <circle cx="88" cy="493" r="5" fill="#a78bfa"/>
+        <circle cx="88" cy="521" r="5" fill="#f472b6"/>
+        <circle cx="88" cy="549" r="5" fill="#fbbf24"/>
+      </g>
+      <text x="106" y="414" fill="#5eead4">Slow dolly-in on a 35mm lens, shallow depth of field.</text>
+      <text x="106" y="442" fill="#38bdf8">An elderly lighthouse keeper in a yellow oilskin coat</text>
+      <text x="106" y="470" fill="#818cf8">climbs the last spiral steps and lights the great lamp.</text>
+      <text x="106" y="498" fill="#a78bfa">A storm-battered tower at dusk, rain streaking the glass.</text>
+      <text x="106" y="526" fill="#f472b6">Warm tungsten glow against cold blue sea light, 16mm grain.</text>
+      <text x="106" y="554" fill="#fbbf24">Audio: howling wind, creaking iron. He mutters: "Not tonight."</text>
+    </g>
+  </g>
+</svg>

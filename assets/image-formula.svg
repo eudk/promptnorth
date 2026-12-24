@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 600" role="img" aria-labelledby="t d">
+  <title id="t">The seven parts of an image brief</title>
+  <desc id="d">Seven tiles: purpose, subject, setting, composition, light, style and constraints, followed by a colour-coded example prompt.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#171335"/>
+    </linearGradient>
+  </defs>
+  <rect width="1220" height="600" rx="24" fill="url(#bg)"/>
+
+  <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="60" y="58" font-size="28" font-weight="800" fill="#f8fafc">The seven parts of an image brief</text>
+    <text x="60" y="86" font-size="16" fill="#94a3b8">Write it the way you would brief a photographer. You rarely need all seven, but the first five do most of the work.</text>
+
+    <g>
+      <rect x="40"   y="116" width="152" height="130" rx="14" fill="#5eead4"/>
+      <rect x="204"  y="116" width="152" height="130" rx="14" fill="#38bdf8"/>
+      <rect x="368"  y="116" width="152" height="130" rx="14" fill="#60a5fa"/>
+      <rect x="532"  y="116" width="152" height="130" rx="14" fill="#818cf8"/>
+      <rect x="696"  y="116" width="152" height="130" rx="14" fill="#a78bfa"/>
+      <rect x="860"  y="116" width="152" height="130" rx="14" fill="#f472b6"/>
+      <rect x="1024" y="116" width="152" height="130" rx="14" fill="#fbbf24"/>
+    </g>
+    <g text-anchor="middle" fill="#0a0f1f">
+      <g font-size="13" font-weight="800" fill-opacity=".6">
+        <text x="116" y="146">1</text><text x="280" y="146">2</text><text x="444" y="146">3</text><text x="608" y="146">4</text><text x="772" y="146">5</text><text x="936" y="146">6</text><text x="1100" y="146">7</text>
+      </g>
+      <g font-size="19" font-weight="800">
+        <text x="116" y="178">Purpose</text>
+        <text x="280" y="178">Subject</text>
+        <text x="444" y="178">Setting</text>
+        <text x="608" y="178">Composition</text>
+        <text x="772" y="178">Light</text>
+        <text x="936" y="178">Style</text>
+        <text x="1100" y="178">Constraints</text>
+      </g>
+      <g font-size="13" font-weight="600" fill-opacity=".8">
+        <text x="116" y="204">what the image</text><text x="116" y="222">is for</text>
+        <text x="280" y="204">who or what,</text><text x="280" y="222">in detail</text>
+        <text x="444" y="204">where and</text><text x="444" y="222">when</text>
+        <text x="608" y="204">framing, angle,</text><text x="608" y="222">empty space</text>
+        <text x="772" y="204">source and</text><text x="772" y="222">direction</text>
+        <text x="936" y="204">medium, lens,</text><text x="936" y="222">palette</text>
+        <text x="1100" y="204">text, size,</text><text x="1100" y="222">must-haves</text>
+      </g>
+    </g>
+
+    <text x="60" y="292" font-size="13" font-weight="700" letter-spacing="2" fill="#5eead4">THE SAME SEVEN PARTS AS ONE PROMPT</text>
+    <rect x="60" y="308" width="1100" height="252" rx="14" fill="#0f172a" stroke="#334155"/>
+    <g>
+      <circle cx="88" cy="341" r="5" fill="#5eead4"/>
+      <circle cx="88" cy="373" r="5" fill="#38bdf8"/>
+      <circle cx="88" cy="405" r="5" fill="#60a5fa"/>
+      <circle cx="88" cy="437" r="5" fill="#818cf8"/>
+      <circle cx="88" cy="469" r="5" fill="#a78bfa"/>
+      <circle cx="88" cy="501" r="5" fill="#f472b6"/>
+      <circle cx="88" cy="533" r="5" fill="#fbbf24"/>
+    </g>
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="16">
+      <text x="106" y="346" fill="#5eead4">A hero image for a bakery's website.</text>
+      <text x="106" y="378" fill="#38bdf8">A baker's flour-dusted hands shaping a sourdough loaf</text>
+      <text x="106" y="410" fill="#60a5fa">on a worn wooden counter, early morning.</text>
+      <text x="106" y="442" fill="#818cf8">Close-up from above, loaf left of centre, clean space on the right.</text>
+      <text x="106" y="474" fill="#a78bfa">Soft window light from the left, long shadows.</text>
+      <text x="106" y="506" fill="#f472b6">Natural editorial photograph, 50mm lens, warm muted palette.</text>
+      <text x="106" y="538" fill="#fbbf24">No text or logos. Landscape 16:9.</text>
+    </g>
+  </g>
+</svg>

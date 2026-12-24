@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="I'm new to AI. Never written a prompt on purpose? Go from zero in ten minutes.">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#1b1240"/></linearGradient></defs>
+  <rect x="2" y="2" width="396" height="296" rx="22" fill="url(#bg)" stroke="#5eead4" stroke-width="3"/>
+  <g transform="translate(72 84)"><path d="M-34 -30 h68 a14 14 0 0 1 14 14 v28 a14 14 0 0 1 -14 14 h-36 l-20 18 v-18 h-12 a14 14 0 0 1 -14 -14 v-28 a14 14 0 0 1 14 -14 z" fill="none" stroke="#5eead4" stroke-width="4" stroke-linejoin="round"/><text x="0" y="12" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#5eead4">?</text></g>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="372" y="52" text-anchor="end" font-size="13" font-weight="700" letter-spacing="2" fill="#5eead4">DOOR 1</text>
+    <text x="30" y="176" font-size="30" font-weight="800" fill="#f8fafc">I'm new to AI</text>
+    <text x="30" y="208" font-size="16" fill="#cbd5e1">Never written a prompt on purpose?</text>
+    <text x="30" y="230" font-size="16" fill="#cbd5e1">Go from zero in ten minutes.</text>
+    <rect x="30" y="250" width="156.2" height="32" rx="16" fill="#5eead4"/>
+    <text x="47" y="271" font-size="15" font-weight="800" fill="#0a0f1f">Start here  →</text>
+  </g>
+</svg>

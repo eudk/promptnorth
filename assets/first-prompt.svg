@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">The same request, written two ways</title>
+  <desc id="d">On the left a three-word prompt that gets a generic answer. On the right the same request with three additions: who it is for, what is wanted, and how it should look.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#171335"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+
+  <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="60" y="58" font-size="28" font-weight="800" fill="#f8fafc">The same request, written two ways</text>
+    <text x="60" y="86" font-size="16" fill="#94a3b8">A prompt is just the message you send. The AI can only work with what is in it.</text>
+
+    <!-- left card -->
+    <rect x="60" y="118" width="400" height="330" rx="18" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+    <text x="84" y="156" font-size="13" font-weight="700" letter-spacing="2" fill="#94a3b8">WHAT MOST PEOPLE TYPE</text>
+    <rect x="84" y="176" width="352" height="64" rx="12" fill="#1e293b"/>
+    <text x="104" y="216" font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="19" fill="#e2e8f0">write about dog walks</text>
+    <text x="84" y="284" font-size="13" font-weight="700" letter-spacing="2" fill="#94a3b8">WHAT COMES BACK</text>
+    <g font-size="16" fill="#cbd5e1">
+      <text x="84" y="314">A long, bland essay about dogs.</text>
+      <text x="84" y="340">Wrong length, wrong tone, wrong reader.</text>
+      <text x="84" y="366">The AI had to guess everything.</text>
+    </g>
+    <text x="84" y="420" font-size="15" font-weight="700" fill="#f87171">It is not the AI being dumb. It was not told.</text>
+
+    <!-- arrow -->
+    <path d="M478 283 H528" stroke="#5eead4" stroke-width="3" fill="none"/>
+    <path d="M540 283 l-14 -8 v16 z" fill="#5eead4"/>
+
+    <!-- right card -->
+    <rect x="556" y="118" width="584" height="330" rx="18" fill="#0f172a" stroke="#5eead4" stroke-width="2"/>
+    <text x="580" y="156" font-size="13" font-weight="700" letter-spacing="2" fill="#5eead4">WHAT WORKS: ADD THREE THINGS</text>
+
+    <g font-size="12" font-weight="800" letter-spacing="1.5">
+      <rect x="580" y="176" width="160" height="26" rx="13" fill="#5eead4"/>
+      <text x="660" y="194" text-anchor="middle" fill="#0a0f1f">1 · THE SITUATION</text>
+      <rect x="580" y="262" width="160" height="26" rx="13" fill="#818cf8"/>
+      <text x="660" y="280" text-anchor="middle" fill="#0a0f1f">2 · THE TASK</text>
+      <rect x="580" y="348" width="160" height="26" rx="13" fill="#f472b6"/>
+      <text x="660" y="366" text-anchor="middle" fill="#0a0f1f">3 · THE SHAPE</text>
+    </g>
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="16.5">
+      <text x="580" y="230" fill="#5eead4">I run a small dog-walking business in Leeds.</text>
+      <text x="580" y="316" fill="#a5b4fc">Write an Instagram post on why daily walks matter.</text>
+      <text x="580" y="402" fill="#f9a8d4">Friendly, under 80 words, end with a question.</text>
+    </g>
+    <g font-size="13" fill="#94a3b8">
+      <text x="754" y="194">who you are, who it is for, why</text>
+      <text x="754" y="280">the one thing you want done</text>
+      <text x="754" y="366">length, tone, format</text>
+    </g>
+
+    <!-- footer -->
+    <rect x="60" y="474" width="1080" height="52" rx="14" fill="none" stroke="#5eead4" stroke-width="1.6"/>
+    <text x="600" y="506" text-anchor="middle" font-size="17" font-weight="700" fill="#5eead4">Same AI, same request. The only difference is how much it knows about what you need.</text>
+  </g>
+</svg>

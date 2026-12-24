@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="t d">
+  <title id="t">Anatomy of a prompt that works</title>
+  <desc id="d">Six stacked layers of a prompt: context and role, reference material, task, constraints with reasons, examples, and output format with the question last.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#171335"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="650" rx="24" fill="url(#bg)"/>
+
+  <g font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="60" y="58" font-size="28" font-weight="800" fill="#f8fafc">Anatomy of a prompt that works</text>
+    <text x="60" y="86" font-size="16" fill="#94a3b8">Top to bottom is the order the model reads it. Not every prompt needs every layer.</text>
+
+    <!-- layer blocks -->
+    <g font-size="19" font-weight="700" fill="#0a0f1f">
+      <rect x="60" y="112" width="330" height="72" rx="14" fill="#5eead4"/>
+      <rect x="60" y="198" width="330" height="72" rx="14" fill="#38bdf8"/>
+      <rect x="60" y="284" width="330" height="72" rx="14" fill="#818cf8"/>
+      <rect x="60" y="370" width="330" height="72" rx="14" fill="#a78bfa"/>
+      <rect x="60" y="456" width="330" height="72" rx="14" fill="#f472b6"/>
+      <rect x="60" y="542" width="330" height="72" rx="14" fill="#fbbf24"/>
+
+      <g fill="#0a0f1f" fill-opacity=".16">
+        <circle cx="100" cy="148" r="20"/>
+        <circle cx="100" cy="234" r="20"/>
+        <circle cx="100" cy="320" r="20"/>
+        <circle cx="100" cy="406" r="20"/>
+        <circle cx="100" cy="492" r="20"/>
+        <circle cx="100" cy="578" r="20"/>
+      </g>
+      <g text-anchor="middle" font-size="18" font-weight="800">
+        <text x="100" y="154">1</text>
+        <text x="100" y="240">2</text>
+        <text x="100" y="326">3</text>
+        <text x="100" y="412">4</text>
+        <text x="100" y="498">5</text>
+        <text x="100" y="584">6</text>
+      </g>
+      <text x="134" y="155">Context and role</text>
+      <text x="134" y="241">Reference material</text>
+      <text x="134" y="327">The task</text>
+      <text x="134" y="413">Constraints, with reasons</text>
+      <text x="134" y="499">Examples</text>
+      <text x="134" y="585">Output format, then ask</text>
+    </g>
+
+    <!-- connectors -->
+    <g stroke-width="2" fill="none">
+      <path d="M390 148 H426" stroke="#5eead4"/>
+      <path d="M390 234 H426" stroke="#38bdf8"/>
+      <path d="M390 320 H426" stroke="#818cf8"/>
+      <path d="M390 406 H426" stroke="#a78bfa"/>
+      <path d="M390 492 H426" stroke="#f472b6"/>
+      <path d="M390 578 H426" stroke="#fbbf24"/>
+    </g>
+
+    <!-- explanations -->
+    <g font-size="17" font-weight="600" fill="#e2e8f0">
+      <text x="440" y="142">Who the model is, who the output is for, and why the task matters.</text>
+      <text x="440" y="228">Long documents go near the top, each wrapped in a labelled tag.</text>
+      <text x="440" y="314">One clear goal, written the way you would brief a sharp new colleague.</text>
+      <text x="440" y="400">A rule sticks better when the model knows why it exists.</text>
+      <text x="440" y="486">Three to five varied examples beat a paragraph of adjectives.</text>
+      <text x="440" y="572">Say exactly what shape you want back, and put the question last.</text>
+    </g>
+    <g font-family="ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace" font-size="13.5" fill="#94a3b8">
+      <text x="440" y="168">You review PRs for a payments team. Readers are on-call engineers.</text>
+      <text x="440" y="254">&lt;doc source="runbook.md"&gt; ... &lt;/doc&gt;</text>
+      <text x="440" y="340">Find bugs that could lose or double-charge money. Skip style nits.</text>
+      <text x="440" y="426">Never suggest retries here: this endpoint is not idempotent.</text>
+      <text x="440" y="512">&lt;example&gt; input, then the ideal output &lt;/example&gt;</text>
+      <text x="440" y="598">Return JSON: [{file, line, risk, fix}] and nothing else.</text>
+    </g>
+  </g>
+</svg>
